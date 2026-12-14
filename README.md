@@ -12,4 +12,4 @@ np-nandanpatil/np-nandanpatil is a ✨ special ✨ repository because its `READM
 You can click the Preview link to take a look at your changes.
 --->
 
-[![Ksham Verified Skill](https://ksham.in/api/share/badge/np-nandanpatil.svg)](https://app.ksham.in/u/np-nandanpatil)
+[![Ksham Verified Skill](https://api.ksham.in/api/share/badge/np-nandanpatil.svg)](https://app.ksham.in/u/np-nandanpatil)
